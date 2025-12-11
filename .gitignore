@@ -1,0 +1,25 @@
+# Python / notebooks
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Data / large artifacts
+data/
+*.npy
+*.faiss
+embeddings_cache/
+faiss_index/
+model_cache/
+*.pt
+*.pth
+
+# OS / editors
+.DS_Store
+.vscode/
+
+# Ignore vector database folder
+legal_cases_db/
+
+# Ignore specific files 
+legal_cases_db/chroma.sqlite3
+legal_cases_db/83287a3a-2991-4638-aa94-b87e604913c8/data_level0.bin
